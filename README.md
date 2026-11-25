@@ -167,21 +167,10 @@ python3 scripts/convert_sama_bulletin.py <report.csv> <bulletin.xlsx>
 2. Enable the schedule on `pl_monthly_sales`.
 3. For alerts, create a Telegram bot and put its token in the Web activity. **Keep the real token out of Git**: the committed pipeline uses the placeholder `<TOKEN>`.
 
-## Results
-
-<!-- Fill in from your own runs. The data is generated, so frame findings as "what the dashboard shows", not market claims. -->
-
-- Months loaded: …
-- Orders / order lines processed: …
-- Run time per month: …
-- What the dashboard shows: Ramadan uplift …, online share …, categories ahead of the market index …
-
-![Report](docs/screenshots/report_overview.png)
-
 ## Tech stack
 
 Microsoft Fabric (Lakehouse, Notebooks, Data Factory pipelines, Deployment pipelines, Git integration) · PySpark · Delta Lake · Power BI (Direct Lake) · Python (pandas) · Telegram Bot API
 
 ## Author
 
-Sarah Alqahtani · [LinkedIn](#) · [Upwork](#)
+Sarah Alqahtani · [LinkedIn](#)
